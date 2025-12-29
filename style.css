@@ -1,0 +1,250 @@
+body {
+  font-family: "Helvetica", "Arial", sans-serif;
+  line-height: 1.8;
+  margin: 0;
+  color: #222;
+}
+
+section {
+  padding: 5px;
+  border-bottom: 1px solid #0a0909; /* ←これが境界線 */
+}
+
+h1 {
+  font-size: 32px;
+  margin: 5px.0;
+}
+
+h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 30
+
+  px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 32px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-top: 30px;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.worries {
+  border-top: 1px solid #ddd;
+  background-color: #110f0f;
+  padding: 80px 20px;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  padding: 20px;
+}
+.fv {
+   min-height: 70vh;
+  background: #fffdfd;
+  border-bottom: 1px solid #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fv-inner {
+  text-align: center;
+  margin: 5px.0;
+}
+
+.fv h1 {
+  font-size: 25px;
+  margin: 5px.0;
+ color: #000000;
+}
+
+.fv p {
+  font-size: 16px;
+  margin-bottom: 24px;
+ color: #030303;
+}
+
+.btn {
+  display: inline-block;
+  padding: 20px 40px;
+  background: #f57e7e;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 40px;
+}
+.worries {
+  background: #fffefe;
+  padding: 200px 20px;
+  text-align: center;
+}
+
+
+.worries h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.worries ul {
+  list-style: none;
+  padding: 0;
+}
+
+.worries li {
+  font-size: 16px;
+  margin-bottom: 10px;
+
+}
+.solution {
+  background: #ffffff;
+  padding: px;
+  text-align: center;
+}
+
+.solution h2 {
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+
+.solution-items {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.solution .item {
+  margin-bottom: 30px;
+}
+
+.solution h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.solution p {
+  font-size: 15px;
+  color: #111010;
+}
+
+.results {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.results h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.results .note {
+  font-size: 17px;
+  color: #e91e1e;
+  margin-bottom: 30px;
+}
+
+.result-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.before, .after {
+  width: 160px;
+  height: 220px;
+  background-color: #c2bcbc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+  .price {
+  padding: 80px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.price h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.price ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.price li {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.price-note {
+  font-size: 14px;
+  color: #070707;
+}
+
+.cta-last {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.cta-last h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.cta-last ul{
+  list-style: none;
+  padding: 100;
+  margin-bottom: 100px;
+}
+
+
+.cta-last li {
+  font-size: 17px;
+  margin-bottom: 10px;
+color: #000000;
+
+}
+
+.btn {
+  display: block;
+  width: fit-content; /* ボタン幅を文字に合わせる */
+  margin: 30px auto 0; /* 上に余白・左右中央 */
+margin-bottom: 40px;
+
+}
+
+.big {
+  font-size: 20spx !important;
+}
+
+@media (min-width: 768px) {
+  section {
+    padding: 100px 0;
+  }
+}
